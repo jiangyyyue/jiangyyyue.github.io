@@ -1,0 +1,163 @@
+@inproceedings{jiang2026mmsnowball,
+  title     = {MM-Snowball: Evaluating and Mitigating Hallucination Snowballing in Multimodal Multi-Turn Dialogue},
+  author    = {Jiang, Yue and Jiang, Xue and Zhang, Lihua and Wang, Zhiqiang and Lu, Yuhang and Wang, Peng and Han, Bo and Zheng, Feng and Yang, Dingkang},
+  booktitle = {Proceedings of the International Conference on Machine Learning},
+  year      = {2026}
+}
+
+@article{jiang2026danmakutppbench,
+  title={Danmakutppbench: A multi-modal benchmark for temporal point process modeling and understanding},
+  author={Jiang, Yue and Li, Jichu and Liu, Yang and Yang, Dingkang and Zhou, Feng and Kong, Quyu},
+  journal={Advances in Neural Information Processing Systems},
+  volume={38},
+  year={2026}
+}
+
+@inproceedings{chen2024miss,
+  title={Miss: A generative pre-training and fine-tuning approach for med-vqa},
+  author={Chen, Jiawei and Yang, Dingkang and Jiang, Yue and Lei, Yuxuan and Zhang, Lihua},
+  booktitle={International conference on artificial neural networks},
+  pages={299--313},
+  year={2024},
+  organization={Springer}
+}
+
+@inproceedings{chen2024can,
+  title={Can llms’ tuning methods work in medical multimodal domain?},
+  author={Chen, Jiawei and Jiang, Yue and Yang, Dingkang and Li, Mingcheng and Wei, Jinjie and Qian, Ziyun and Zhang, Lihua},
+  booktitle={International conference on medical image computing and computer-assisted intervention},
+  pages={112--122},
+  year={2024},
+  organization={Springer}
+}
+
+@article{li2024toward,
+  title={Toward robust incomplete multimodal sentiment analysis via hierarchical representation learning},
+  author={Li, Mingcheng and Yang, Dingkang and Liu, Yang and Wang, Shunli and Chen, Jiawei and Wang, Shuaibing and Wei, Jinjie and Jiang, Yue and Xu, Qingyao and Hou, Xiaolu and others},
+  journal={Advances in Neural Information Processing Systems},
+  volume={37},
+  pages={28515--28536},
+  year={2024}
+}
+
+@inproceedings{jiang2025comt,
+  title={Comt: Chain-of-medical-thought reduces hallucination in medical report generation},
+  author={Jiang, Yue and Chen, Jiawei and Yang, Dingkang and Li, Mingcheng and Wang, Shunli and Wu, Tong and Li, Ke and Zhang, Lihua},
+  booktitle={ICASSP 2025-2025 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  pages={1--5},
+  year={2025},
+  organization={IEEE}
+}
+
+@article{chen2024detecting,
+  title={Detecting and evaluating medical hallucinations in large vision language models},
+  author={Chen, Jiawei and Yang, Dingkang and Wu, Tong and Jiang, Yue and Hou, Xiaolu and Li, Mingcheng and Wang, Shunli and Xiao, Dongling and Li, Ke and Zhang, Lihua},
+  journal={arXiv preprint arXiv:2406.10185},
+  year={2024}
+}
+
+@article{yang2024pediatricsgpt,
+  title={Pediatricsgpt: Large language models as chinese medical assistants for pediatric applications},
+  author={Yang, Dingkang and Wei, Jinjie and Xiao, Dongling and Wang, Shunli and Wu, Tong and Li, Gang and Li, Mingcheng and Wang, Shuaibing and Chen, Jiawei and Jiang, Yue and others},
+  journal={Advances in Neural Information Processing Systems},
+  volume={37},
+  pages={138632--138662},
+  year={2024}
+}
+
+@inproceedings{hou2025bloomscene,
+  title={BloomScene: Lightweight structured 3D gaussian splatting for crossmodal scene generation},
+  author={Hou, Xiaolu and Li, Mingcheng and Yang, Dingkang and Chen, Jiawei and Qian, Ziyun and Zhao, Xiao and Jiang, Yue and Wei, Jinjie and Xu, Qingyao and Zhang, Lihua},
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+  volume={39},
+  number={4},
+  pages={3536--3544},
+  year={2025}
+}
+
+@inproceedings{li2025mccd,
+  title={Mccd: Multi-agent collaboration-based compositional diffusion for complex text-to-image generation},
+  author={Li, Mingcheng and Hou, Xiaolu and Liu, Ziyang and Yang, Dingkang and Qian, Ziyun and Chen, Jiawei and Wei, Jinjie and Jiang, Yue and Xu, Qingyao and Zhang, Lihua},
+  booktitle={2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  pages={13263--13272},
+  year={2025},
+  organization={IEEE}
+}
+
+@inproceedings{chen2024efficiency,
+  title={Efficiency in focus: Layernorm as a catalyst for fine-tuning medical visual language models},
+  author={Chen, Jiawei and Yang, Dingkang and Jiang, Yue and Li, Mingcheng and Wei, Jinjie and Hou, Xiaolu and Zhang, Lihua},
+  booktitle={Proceedings of the 32nd ACM international conference on multimedia},
+  pages={3122--3130},
+  year={2024}
+}
+
+@inproceedings{jiang2026satiredecoder,
+  title={Satiredecoder: Visual cascaded decoupling for enhancing satirical image comprehension},
+  author={Jiang, Yue and Xue, Haiwei and Han, Minghao and Li, Mingcheng and Hou, Xiaolu and Yang, Dingkang and Zhang, Lihua and Zheng, Xu},
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+  volume={40},
+  number={7},
+  pages={5468--5476},
+  year={2026}
+}
+
+@article{jiang2025fysicsworld,
+  title={Fysicsworld: A unified full-modality benchmark for any-to-any understanding, generation, and reasoning},
+  author={Jiang, Yue and Yang, Dingkang and Han, Minghao and Han, Jinghang and Chen, Zizhi and Liu, Yizhou and Li, Mingcheng and Zhai, Peng and Zhang, Lihua},
+  journal={arXiv preprint arXiv:2512.12756},
+  year={2025}
+}
+
+@article{han2026omnifysics,
+  title={OmniFysics: Towards Physical Intelligence Evolution via Omni-Modal Signal Processing and Network Optimization},
+  author={Han, Minghao and Yang, Dingkang and Jiang, Yue and Liu, Yizhou and Zhai, Peng and Zhang, Lihua},
+  journal={IEEE Journal of Selected Topics in Signal Processing (JSTSP)},
+  year={2026}
+}
+
+@article{liu2026understanding,
+  title={Understanding Meets Generation: Design Philosophies and Emerging Directions Toward Unified Models},
+  author={Liu, Yizhou and Han, Minghao and Jiang, Yue and Han, Jinghang and Chen, Zizhi and Sun, Mingyang and Zhai, Peng and Yang, Laurence T and Liu, Jiangchuan and Liu, Yang and others},
+  year={2026},
+  publisher={TechRxiv}
+}
+
+@article{zhu2026survey,
+  title={A Survey on Large Language Model-based Multi-Agent Systems: Paradigms, Applications, and Challenges},
+  author={Zhu, Mingjie and Li, Mingcheng and Cui, Mingzhang and Qian, Ziyun and Jiang, Yue and Han, Minghao and Sun, Mingyang and Chen, Zizhi and Liu, Yizhou and Liu, Yang and others},
+  year={2026},
+  publisher={TechRxiv}
+}
+
+@inproceedings{jiang2026multi,
+  title={Multi-Agent Diagnostic Collaboration and Segmentation-Aware Residual Decoding for Hallucination-Resistant Medical VQA},
+  author={Jiang, Yue and Han, Minghao and Li, Mingcheng and Hou, Xiaolu and Zhang, Hao and Zhu, Wenkai and Li, Hao and He, Yangfan and Wu, Guangxin and Yang, Dingkang and others},
+  booktitle={ICASSP 2026-2026 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  pages={11122--11126},
+  year={2026},
+  organization={IEEE}
+}
+
+@inproceedings{wu2026vision,
+  title={Vision meets language: Adaptive joint pruning for efficient multimodal models},
+  author={Wu, Guangxin and Zhang, Zumeng and Li, Hao and He, Yangfan and Jiang, Yue and Kang, Zhaolu and Zhou, Weilin and Zhang, Hao},
+  booktitle={ICASSP 2026-2026 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  pages={19727--19731},
+  year={2026},
+  organization={IEEE}
+}
+
+@article{liu2026omnifysicsnano,
+  title={OmniFysics-Nano-V2 Technical Report: Understanding the Physical World Across Modalities},
+  author={Liu, Yizhou and Han, Jinghang and Qiu, Kaixiang and He, Qi and Han, Minghao and Jiang, Yue and Chen, Xujia and Zou, Wei and Wang, Shunli and Zhang, Lihua and others},
+  journal={arXiv preprint arXiv:2609.25738},
+  year={2026}
+}
+
+@article{qiu2026omnifysicscaption,
+  title={OmniFysics-Captioner technical report: Grounding omni-modal understanding in the physical world for better captioning},
+  author={Qiu, Kaixiang and Han, Minghao and Liu, Keliang and Liu, Yizhou and Han, Jinghan and Jiang, Yue and Wu, Xuecheng and Wang, Shunli and Zhang, Lihua and Yang, Dingkang},
+  journal={arXiv preprint arXiv:2609.31714},
+  year={2026}
+}
